@@ -1,0 +1,45 @@
+{
+    "project": "SECOM Manufacturing Failure Prediction",
+    "model": "Class-weighted Logistic Regression",
+    "dataset": {
+        "total_observations": 1567,
+        "total_sensor_features": 590,
+        "total_passes": 1463,
+        "total_failures": 104,
+        "total_failure_rate": 0.06636885768985322
+    },
+    "split": {
+        "training_observations": 1253,
+        "testing_observations": 314,
+        "training_failures": 83,
+        "testing_failures": 21,
+        "method": "Stratified 80/20",
+        "random_state": 42
+    },
+    "model_settings": {
+        "class_weight": "balanced",
+        "penalty": "L2",
+        "C": 1.0,
+        "threshold": 0.5,
+        "retained_features": 474
+    },
+    "metrics": {
+        "accuracy": 0.8471337579617835,
+        "precision": 0.15384615384615385,
+        "recall": 0.2857142857142857,
+        "brier_score": 0.1360290108637326,
+        "average_gap": 0.38811948835644766,
+        "log10_likelihood": -102.08960941145801,
+        "mean_log10_likelihood": -0.32512614462247774,
+        "recall_95_percent_interval": [
+            0.13813675745628204,
+            0.49956773822837586
+        ]
+    },
+    "confusion_matrix": {
+        "true_negative": 260,
+        "false_positive": 33,
+        "false_negative": 15,
+        "true_positive": 6
+    }
+}
